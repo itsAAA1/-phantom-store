@@ -494,22 +494,22 @@ const products = [
   // ===== جمال =====
   
   // ===== أكل صحي =====
-  { id:21, name:'Organic Raw Honey 500g', cat:'food', emoji:'🍯', platform:'ali', link:'https://s.click.aliexpress.com/e/_DdKqLPj' },
-  { id:22, name:'Almond Butter Natural 500g', cat:'food', emoji:'🥜', platform:'ali', link:'https://s.click.aliexpress.com/e/_DdKqLPj' },
-  { id:23, name:'Coconut Oil Organic Cold-Pressed', cat:'food', emoji:'🥥', platform:'ali', link:'https://s.click.aliexpress.com/e/_DdKqLPj' },
+  { id:21, name:'Raw Honey — search on iHerb', cat:'food', emoji:'🍯', platform:'iherb', link:'https://www.iherb.com/search?kw=raw%%20honey&rcode=HLA5195' },
+  { id:22, name:'Almond Butter — search on iHerb', cat:'food', emoji:'🥜', platform:'iherb', link:'https://www.iherb.com/search?kw=almond%%20butter&rcode=HLA5195' },
+  { id:23, name:'Organic Virgin Coconut Oil — search on iHerb', cat:'food', emoji:'🥥', platform:'iherb', link:'https://www.iherb.com/search?kw=organic%%20virgin%%20coconut%%20oil&rcode=HLA5195' },
   
   // ===== تقنية =====
   
   // ===== منزل =====
-  { id:28, name:'Air Purifier HEPA H13 Smart', cat:'home', emoji:'💨', platform:'ali', link:'https://s.click.aliexpress.com/e/_DdKqLPj' },
-  { id:29, name:'Smart LED Bulbs RGB 4-Pack', cat:'home', emoji:'💡', platform:'ali', link:'https://s.click.aliexpress.com/e/_DdKqLPj' },
+  { id:28, name:'2-in-1 Air Purifier + Humidifier, H13 True HEPA', cat:'home', emoji:'💨', platform:'ali', link:'https://s.click.aliexpress.com/e/_c4S16nVR' },
+  { id:29, name:'Tuya Smart LED Bulb RGB E27 (WiFi/Bluetooth)', cat:'home', emoji:'💡', platform:'ali', link:'https://s.click.aliexpress.com/e/_c4MmLfK1' },
   
   // ===== رياضة =====
-  { id:30, name:'Yoga Mat Premium 6mm Non-Slip', cat:'sport', emoji:'🧘', platform:'ali', link:'https://s.click.aliexpress.com/e/_DdKqLPj' },
-  { id:32, name:'Resistance Bands Set 5 Levels', cat:'sport', emoji:'💪', platform:'ali', link:'https://s.click.aliexpress.com/e/_DdKqLPj' },
+  { id:30, name:'Foldable EVA Yoga Mat 3/4/6mm', cat:'sport', emoji:'🧘', platform:'ali', link:'https://s.click.aliexpress.com/e/_c2xBdJNX' },
+  { id:32, name:'Resistance Bands 4/5 Levels (Pull-Up Assist)', cat:'sport', emoji:'💪', platform:'ali', link:'https://s.click.aliexpress.com/e/_c4dyVVBj' },
   
   // ===== موضة =====
-  { id:35, name:'Leather Belt Premium Quality', cat:'fashion', emoji:'👔', platform:'ali', link:'https://s.click.aliexpress.com/e/_DdKqLPj' },
+  { id:35, name:'OYIFAN Genuine Leather Belt, Automatic Buckle', cat:'fashion', emoji:'👔', platform:'ali', link:'https://s.click.aliexpress.com/e/_c2RredgN' },
 ];
 
 let currentProducts = [...products];
@@ -536,7 +536,7 @@ function renderProducts(list) {
       <div class="product-info">
         <div class="product-name">${p.name}</div>
         <div class="product-price">السعر في ${p.platform === 'iherb' ? 'iHerb' : 'AliExpress'} وقت الطلب</div>
-        <a href="${p.link}" target="_blank" class="buy-btn btn-${p.platform}" onclick="event.stopPropagation()">${p.platform === 'iherb' ? '🛒 شوف المنتج في iHerb' : '🛒 دوّره في عروض AliExpress'}</a>
+        <a href="${p.link}" target="_blank" class="buy-btn btn-${p.platform}" onclick="event.stopPropagation()">${p.platform === 'iherb' ? '🛒 شوف المنتج في iHerb' : '🛒 شوف المنتج في AliExpress'}</a>
       </div>
     </div>
   `).join('');
