@@ -1,13 +1,11 @@
 <div align="center">
 
-# 🌿 Phantom Store | متجر فانتوم
-### متجر الأعشاب والمكملات الغذائية الاحترافي
+# ⚡ Phantom Store | متجر فانتوم
+### مكملات • تقنية • موضة • جمال — روابط شراكة مختارة
 
-[![Status](https://img.shields.io/badge/Status-Live-brightgreen?style=for-the-badge)]()
-[![Platform](https://img.shields.io/badge/Platform-Web-blue?style=for-the-badge)]()
-[![Language](https://img.shields.io/badge/Language-Arabic-orange?style=for-the-badge)]()
-
-> **"صحتك أولويتنا — جودتنا ضماننا"**
+[![Status](https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge)]()
+[![Type](https://img.shields.io/badge/Type-Affiliate_Store-blue?style=for-the-badge)]()
+[![Language](https://img.shields.io/badge/Language-Arabic-green?style=for-the-badge)]()
 
 </div>
 
@@ -15,70 +13,56 @@
 
 ## 🛒 عن المتجر
 
-**متجر فانتوم** هو منصة تجارة إلكترونية متخصصة في بيع **الأعشاب الطبيعية** و**المكملات الغذائية** عالية الجودة. يعمل المتجر بنموذج **Dropshipping** لتقليل التكاليف وضمان أفضل الأسعار للعملاء.
+**متجر فانتوم** صفحة منتجات مختارة تودّي الزائر لصفحة المنتج في المتجر الأصلي (Amazon وiHerb وAliExpress). الشراء والدفع والشحن والإرجاع كلها تتم في المتجر الأصلي حسب شروطه، مو في فانتوم.
 
-### المنتجات الرئيسية:
-- 🌿 أعشاب طبيعية (أشواغاندا، الزنجبيل، الكركم)
-- 💊 فيتامينات ومكملات (Omega-3، Vitamin D، ZMA)
-- 🏋️ مكملات الرياضة (Protein، Creatine، BCAA)
-- 🧘 منتجات الصحة العامة والمناعة
+> **إفصاح:** الروابط روابط شراكة (Affiliate). إذا اشتريت عن طريقها ممكن أحصل على عمولة، وسعرك ما يتغيّر.
 
 ---
 
-## ✨ المميزات
+## 📦 المحتوى الحالي (النسخة v2)
 
-| الميزة | التفاصيل |
+| البند | التفاصيل |
 |---|---|
-| **الدفع** | مدى، Visa، PayPal، Apple Pay |
-| **الشحن** | توصيل لجميع مناطق المملكة |
-| **الضمان** | ضمان استرداد 14 يوم |
-| **الدعم** | دعم على مدار الساعة |
-| **الجودة** | منتجات معتمدة وأصلية |
+| **عدد المنتجات** | 35 منتج |
+| **الفئات** | 9 فئات: مكملات، فيتامينات، بروتين، جمال، صحي، تقنية، منزل، رياضة، موضة |
+| **مصادر الروابط** | Amazon (15)، iHerb (12)، AliExpress (8) |
+| **أكواد الخصم** | iHerb: `HLA5195` |
 
 ---
 
-## 🚀 التقنيات المستخدمة
+## 🗂️ ملفات المستودع
+
+| الملف | الوصف |
+|---|---|
+| `phantom-store-v2.html` | النسخة الأحدث (35 منتج) |
+| `phantom-store-pro.html` | النسخة الأقدم (30 منتج) |
+| `فانتوم متجر الكتروني phantom-final.pdf` | ملف تعريفي بالمتجر |
+
+---
+
+## 🚀 التقنيات
 
 ```
-Frontend:  HTML5, CSS3, JavaScript
-Design:    Responsive Design (Mobile First)
-Payment:   Stripe, PayPal Integration
-Hosting:   GitHub Pages / Vercel
+Frontend:  HTML5, CSS3, JavaScript (ملف واحد بدون خادم)
+Design:    Responsive (Mobile First)
 ```
 
 ---
 
-## 📦 تشغيل المتجر محلياً
+## 💻 تشغيل المتجر على جهازك
 
 ```bash
-# استنساخ المستودع
 git clone https://github.com/itsAAA1/-phantom-store.git
-
-# فتح المتجر
-open phantom-store-pro.html
+cd -- -phantom-store
+open phantom-store-v2.html
 ```
-
----
-
-## 📊 إحصائيات المشروع
-
-- **المنتجات:** 50+ منتج
-- **الفئات:** 8 فئات رئيسية
-- **اللغة:** عربي (مع دعم إنجليزي)
-- **الاستجابة:** متوافق مع جميع الأجهزة
 
 ---
 
 ## 📞 التواصل
 
 - **البريد:** phantom.store.sa@gmail.com
-- **واتساب:** متاح عبر الموقع
-- **الموقع:** [phantom-store.vercel.app](https://phantom-store.vercel.app)
+- **روابطي:** [beacons.ai/itsaaa](https://beacons.ai/itsaaa)
+- **GitHub:** [github.com/itsAAA1](https://github.com/itsAAA1)
 
----
-
-<div align="center">
-
-**🌿 متجر فانتوم — طبيعي، أصيل، موثوق 🌿**
-
-</div>
+> المتجر غير منشور على رابط عام حاليًا.
